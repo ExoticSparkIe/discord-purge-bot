@@ -1,0 +1,16 @@
+# Node modules (installed packages)
+node_modules/
+
+# Environment files (bot token, secrets)
+*.env
+
+# Log files
+logs/
+*.log
+
+# Optional: PM2 process files
+.pm2/
+
+# Optional: OS system files
+.DS_Store
+Thumbs.db
